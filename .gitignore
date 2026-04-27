@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+venv/
+.env
+build/
+dist/
+commands.txt
+extra files/

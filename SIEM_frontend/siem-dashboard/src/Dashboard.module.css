@@ -1,0 +1,223 @@
+/* Container & Background */
+.dashboardContainer {
+    background-color: #0d1117;
+    min-height: 100vh;
+    color: #c9d1d9;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    padding: 20px 40px;
+}
+
+/* Header Styling */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 20px;
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #58a6ff; /* Cyber blue */
+    display: inline-block;
+    vertical-align: middle;
+    letter-spacing: 1px;
+}
+
+.icon {
+    font-size: 28px;
+    margin-right: 15px;
+    vertical-align: middle;
+}
+
+.version {
+    font-size: 12px;
+    color: #8b949e;
+    font-weight: normal;
+    margin-left: 10px;
+    background: #161b22;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* Status & Stats */
+.stats {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.statBox {
+    text-align: right;
+    margin-right: 20px;
+}
+
+.statLabel {
+    display: block;
+    font-size: 11px;
+    color: #8b949e;
+    text-transform: uppercase;
+}
+
+.statValue {
+    font-size: 20px;
+    font-weight: bold;
+    color: #f0f6fc;
+}
+
+.statusBadge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.live {
+    background-color: rgba(35, 134, 54, 0.2);
+    color: #3fb950;
+    border: 1px solid rgba(35, 134, 54, 0.5);
+}
+
+.blink {
+    animation: blinker 1.5s linear infinite;
+    font-size: 10px;
+}
+
+@keyframes blinker {
+    50% { opacity: 0; }
+}
+
+/* Table Wrapper */
+.tableWrapper {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+/* Table Styling */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.table thead {
+    background-color: #21262d;
+}
+
+.table th {
+    text-align: left;
+    padding: 15px;
+    color: #8b949e;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+    border-bottom: 1px solid #30363d;
+}
+
+.table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #21262d;
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background-color: #21262d;
+}
+
+/* Specific Columns */
+.timeCol {
+    color: #8b949e;
+    font-feature-settings: "tnum";
+    font-variant-numeric: tabular-nums;
+}
+
+.ipFont {
+    font-family: 'Consolas', 'Courier New', monospace;
+    color: #a5d6ff;
+}
+
+.ruleName {
+    font-weight: 600;
+    color: #f0f6fc;
+}
+
+.descCol {
+    color: #c9d1d9;
+    max-width: 400px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Severity Badges */
+.badge {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.critical {
+    background: rgba(218, 54, 51, 0.2);
+    color: #f85149;
+    border: 1px solid rgba(248, 81, 73, 0.4);
+}
+
+.high {
+    background: rgba(210, 153, 34, 0.2);
+    color: #d29922;
+    border: 1px solid rgba(210, 153, 34, 0.4);
+}
+
+.medium {
+    background: rgba(56, 139, 253, 0.2);
+    color: #58a6ff;
+    border: 1px solid rgba(88, 166, 255, 0.4);
+}
+
+.low {
+    background: rgba(139, 148, 158, 0.2);
+    color: #8b949e;
+    border: 1px solid #30363d;
+}
+
+/* AI Score Styling */
+.scoreCol {
+    font-family: monospace;
+    font-weight: bold;
+}
+
+.badScore {
+    color: #f85149; /* Red for high anomaly */
+}
+
+.okScore {
+    color: #3fb950; /* Green for low anomaly */
+}
+
+.na {
+    color: #484f58;
+}
+
+/* Special Row Effects */
+.criticalRow {
+    background-color: rgba(248, 81, 73, 0.05);
+    border-left: 3px solid #f85149;
+}
+
+.emptyState {
+    text-align: center;
+    padding: 40px;
+    color: #8b949e;
+    font-style: italic;
+}
